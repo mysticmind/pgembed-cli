@@ -38,6 +38,7 @@ export default defineConfig({
       { text: 'Reference', link: '/reference/commands' },
       { text: 'npm', link: 'https://www.npmjs.com/package/pgembed' },
       { text: 'NuGet', link: 'https://www.nuget.org/packages/pgembed/' },
+      { text: 'Sponsor', link: 'https://github.com/sponsors/mysticmind' },
     ],
     sidebar: [
       {
@@ -73,6 +74,7 @@ export default defineConfig({
     ],
     socialLinks: [
       { icon: 'github', link: 'https://github.com/mysticmind/pgembed-cli' },
+      { icon: 'githubsponsors', link: 'https://github.com/sponsors/mysticmind', ariaLabel: 'Sponsor on GitHub' },
     ],
     search: { provider: 'local' },
     editLink: {
