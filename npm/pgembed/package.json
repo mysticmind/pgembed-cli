@@ -11,6 +11,7 @@
   },
   "license": "MIT",
   "author": "Babu Annamalai",
+  "funding": "https://github.com/sponsors/mysticmind",
   "mcpName": "io.github.mysticmind/pgembed",
   "bin": {
     "pgembed": "pgembed.js"

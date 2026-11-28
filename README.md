@@ -10,6 +10,9 @@ can do the same.
 
 **Documentation: [mysticmind.github.io/pgembed-cli](https://mysticmind.github.io/pgembed-cli/)**
 
+If pgembed has saved you time, please consider sponsoring me on GitHub.<br>
+<a href="https://github.com/sponsors/mysticmind" target="_blank"><img height="30" style="border:0px;height:36px;" src="https://img.shields.io/static/v1?label=GitHub Sponsor&message=%E2%9D%A4&logo=GitHub" border="0" alt="GitHub Sponsor" /></a>
+
 ```console
 $ pgembed start app --version 17
 ● Started app: PostgreSQL 17.11.0 on port 5432
